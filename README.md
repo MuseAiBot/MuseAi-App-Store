@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # Muse AI App Store
 
 <img width="2560" height="1440" alt="05_geometric_topdown" src="https://github.com/user-attachments/assets/91731059-ecf5-48fd-baa2-e5c98934af5a" />
