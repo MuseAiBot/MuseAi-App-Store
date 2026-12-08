@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-App-Store&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-App-Store banner" />
 # MuseAi-App-Store
 > Muse AI App Store A static, owner-published storefront for small AI apps distributed through GitHub Releases. There is no application backend: the storefront is HTML/CSS/JavaScript, catalog data is JSON, and access is controlled by the private GitHub packages repository.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -15,6 +14,15 @@
 <img width="2560" height="1440" alt="05_geometric_topdown" src="https://github.com/user-attachments/assets/91731059-ecf5-48fd-baa2-e5c98934af5a" />
 
 A static, owner-published storefront for small AI apps distributed through GitHub Releases. There is no application backend: the storefront is HTML/CSS/JavaScript, catalog data is JSON, and access is controlled by the private GitHub packages repository.
+
+
+## How it works
+
+![Store architecture: static storefront, JSON catalog, private packages gate](images/store-architecture.png)
+
+![Release rules: every release needs attribution, checksum, signature, review](images/release-rules.png)
+
+![Catalog snapshot: 6 listings, all v0.1.0](images/catalog-snapshot.png)
 
 ## Rules at a glance
 - Only the owner publishes public listings and releases.
