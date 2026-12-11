@@ -1,5 +1,7 @@
 <div align="center">
 # MuseAi-App-Store
+
+![MuseAi-App-Store](assets/hero.svg)
 > Muse AI App Store A static, owner-published storefront for small AI apps distributed through GitHub Releases. There is no application backend: the storefront is HTML/CSS/JavaScript, catalog data is JSON, and access is controlled by the private GitHub packages repository.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
